@@ -8,6 +8,7 @@ export const GENERAL_INFO = {
     upworkProfile:
         'https://www.upwork.com/freelancers/~019e70c8ecdcac97a3?mp_source=share',
     mail: 'mailto:hemal.akanda.39@gmail.com',
+    whatsapp: 'https://wa.me/8801758632013',
 };
 
 export const SOCIAL_LINKS = [

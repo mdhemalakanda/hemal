@@ -57,7 +57,7 @@ const Banner = () => {
                         as="link"
                         target="_blank"
                         rel="noopener noreferrer"
-                        href={GENERAL_INFO.mail}
+                        href={GENERAL_INFO.whatsapp}
                         variant="primary"
                         className="mt-9 banner-button slide-up-and-fade"
                     >
