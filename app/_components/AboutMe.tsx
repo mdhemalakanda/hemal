@@ -74,7 +74,7 @@ const AboutMe = () => {
                             <p className="slide-up-and-fade">
                                 I&apos;m a professional WordPress Developer who
                                 helped 1300+ clients to build their business.
-                                Any type of project that you're thinking, I can
+                                Any type of project that youre thinking, I can
                                 build for you.
                             </p>
                             <p className="mt-3 slide-up-and-fade">
